@@ -97,5 +97,5 @@ GEMINI_API_KEY=your_key_here
 npm run dev
 ```
 
-Open **http://localhost:5300**. To check Gemini, open **http://localhost:5300/api/ai-status**.
+Open **http://localhost:5300/**. To check Gemini, open **http://localhost:5300/api/ai-status**.
 
